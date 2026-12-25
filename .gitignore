@@ -1,0 +1,17 @@
+# Wi-Fi passwords and other credentials
+secrets.h
+.env
+
+# Arduino and PlatformIO build output
+build/
+.pio/
+*.bin
+*.elf
+*.map
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
