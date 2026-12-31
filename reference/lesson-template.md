@@ -28,7 +28,7 @@ The process analogy, in a few lines.
 
 ## Code
 
-Only if there is any. Link to `code/SketchName/SketchName.ino` and explain the important lines.
+Only if there is any. Link to `90-All Sketches of this project/SketchName/SketchName.ino` and explain the important lines.
 
 ## Quick check
 

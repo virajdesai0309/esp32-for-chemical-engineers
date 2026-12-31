@@ -32,10 +32,11 @@ The [full analogy table](reference/analogies.md) also says where each comparison
 | Module | What it covers | Status |
 |---|---|---|
 | [00 Start here](00-start-here/README.md) | Parts, tools, simulator, first power-up | Ready |
-| [01 Basics](01-basics/README.md) | Circuits, breadboard, LEDs, resistors, buttons, voltage dividers. No code. | Draft, bench photos to come |
-| [02 ESP32 fundamentals](02-esp32-fundamentals/README.md) | First program, inputs, outputs, display, Wi-Fi | Planned |
+| [01 Basics](01-basics/README.md) | Circuits, breadboard, LEDs, resistors, buttons, voltage dividers. No code. | Bench builds done for lessons 3 to 5 |
+| [02 ESP32 fundamentals](02-esp32-fundamentals/README.md) | Software setup, first program, inputs, outputs, display, Wi-Fi | Setup ready, lessons planned |
 | [03 Sensors and actuators](03-sensors-and-actuators/README.md) | Temperature, level, gas, moisture, relay, servo and more | Planned |
 | [04 Process projects](04-process-projects/README.md) | Temperature alarm, tank level control, gas alarm, batch permissive, mini DCS | Planned |
+| [All sketches](90-All%20Sketches%20of%20this%20project/README.md) | Every program used in the lessons, in one folder | Growing |
 | [Reference](reference/README.md) | Analogies, glossary, resistor colours, ISA tags | Ready |
 
 ## How each lesson works

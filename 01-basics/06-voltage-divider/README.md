@@ -1,5 +1,7 @@
 # Lesson 6: Voltage divider
 
+> **Bench build on hold.** My kit has an LDR *module* (HW-072), which only gives an on/off output. This lesson needs a bare 2-leg LDR and a multimeter, so I'll build it once I have them. You can still read it and run the circuit in the simulator, or go on to [Lesson 7](../07-fault-finding/README.md).
+
 **You will learn:** how two resistors make an in-between voltage. This is how many simple sensors work, and how you protect the ESP32 from 5 V signals.
 
 ## Think of two restrictions with a pressure tapping between them

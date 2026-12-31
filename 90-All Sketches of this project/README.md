@@ -1,0 +1,31 @@
+# All sketches
+
+Every program (sketch) used in this repo, in one place. Each lesson links to its own sketch here.
+
+| Sketch | What it does | Used in |
+|---|---|---|
+| [SetupTest](SetupTest/SetupTest.ino) | Sends messages to the Serial Monitor to prove that the setup works. No wiring needed. | [Setup](../02-esp32-fundamentals/00-setup/README.md) |
+
+## To open one
+
+Download or clone the repo, go into the sketch's folder and double-click the `.ino` file. It opens in Arduino IDE.
+
+## To add one
+
+Arduino needs each sketch in a folder with the **same name** as the file:
+
+```
+SetupTest/
+  SetupTest.ino
+```
+
+1. In Arduino IDE, choose **File > Save As** and go to this folder.
+2. Type the name only, such as `BlinkLED`. Don't type `.ino`, because the IDE adds it.
+3. Use no spaces in the name.
+4. Add a row to the table above.
+
+**Before sharing a sketch,** take out Wi-Fi names, passwords and keys.
+
+---
+
+[Back to the main page](../README.md)
