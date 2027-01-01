@@ -8,6 +8,8 @@ Every program (sketch) used in this repo, in one place. Each lesson links to its
 | [BlinkLED](BlinkLED/BlinkLED.ino) | Switches an LED on `D26` on and off, one second each | [Lesson 1: first program](../02-esp32-fundamentals/01-first-program/README.md) |
 | [ButtonLED](ButtonLED/ButtonLED.ino) | Lights the LED while you hold the button on `D27` | [Lesson 2: read a push button](../02-esp32-fundamentals/02-reading-a-button/README.md) |
 | [ButtonToggle](ButtonToggle/ButtonToggle.ino) | Press once for on, press again for off | [Lesson 2: read a push button](../02-esp32-fundamentals/02-reading-a-button/README.md) |
+| [RGBFade](RGBFade/RGBFade.ino) | Ramps red, green and blue from 0 to 100% and back | [Lesson 4: RGB LED](../02-esp32-fundamentals/04-pwm-rgb-led/README.md) |
+| [StatusLamp](StatusLamp/StatusLamp.ino) | Steps through stopped, running, warning and trip colours with the button | [Lesson 4: RGB LED](../02-esp32-fundamentals/04-pwm-rgb-led/README.md) |
 
 ## To open one
 

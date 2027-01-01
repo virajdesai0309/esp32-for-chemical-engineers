@@ -39,7 +39,7 @@ These are starting points. Each lesson gives the final choice.
 | Green LED | DO | `D33` | 220 Ω resistor in series |
 | Push button | DI | `D27` | Turn on the built-in pull-up in code |
 | Buzzer | DO | `D25` | |
-| RGB LED module | DO × 3 | `D16`, `D17`, `D18` | Check whether your module has resistors on it |
+| RGB LED module | DO × 3 | `D16`, `D17`, `D18` | The HW-479 module already has resistors on it |
 | OLED display | I2C | `D21` SDA, `D22` SCL | Power from 3.3 V |
 | DHT11 temperature and humidity | Digital data | `D4` | Power from 3.3 V |
 | MQ-2 gas sensor | AI | `D34` | Its output can reach 5 V. Needs a [voltage divider](../01-basics/06-voltage-divider/README.md). |

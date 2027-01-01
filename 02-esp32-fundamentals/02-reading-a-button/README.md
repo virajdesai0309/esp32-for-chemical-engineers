@@ -246,4 +246,4 @@ A PLC input card usually runs on 24 V, filters out bounce and is isolated from t
 
 ---
 
-Previous: [Lesson 1: blink an LED](../01-first-program/README.md) · [Module index](../README.md)
+Previous: [Lesson 1: blink an LED](../01-first-program/README.md) · [Module index](../README.md) · Next: [Lesson 4: RGB LED](../04-pwm-rgb-led/README.md)
