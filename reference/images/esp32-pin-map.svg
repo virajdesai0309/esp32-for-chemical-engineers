@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 850" width="1160" height="850" font-family="DejaVu Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1160" height="850" fill="#fff"/>
+<text x="30" y="44" font-size="27" fill="#1f2933" text-anchor="start" font-weight="bold">ESP32 pin map: 30-pin board</text>
+<text x="30" y="72" font-size="16" fill="#52606d" text-anchor="start" font-weight="normal">Antenna at the top, USB socket at the bottom. The labels match the expansion board.</text>
+<rect x="30" y="92" width="58" height="26" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="59" y="110" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">OK</text>
+<text x="96" y="110" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Good first choice</text>
+<rect x="282.2" y="92" width="58" height="26" rx="5" fill="#1d5fbf" stroke="none" stroke-width="1.5"/>
+<text x="311.2" y="110" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">IN</text>
+<text x="348.2" y="110" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Input only</text>
+<rect x="474.2" y="92" width="58" height="26" rx="5" fill="#f2b705" stroke="none" stroke-width="1.5"/>
+<text x="503.2" y="110" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">CARE</text>
+<text x="540.2" y="110" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Avoid while learning</text>
+<rect x="752.2" y="92" width="58" height="26" rx="5" fill="#b3261e" stroke="none" stroke-width="1.5"/>
+<text x="781.2" y="110" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">NO</text>
+<text x="818.2" y="110" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Don't use</text>
+<rect x="935.6" y="92" width="58" height="26" rx="5" fill="#4b5563" stroke="none" stroke-width="1.5"/>
+<text x="964.6" y="110" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">PWR</text>
+<text x="1001.6" y="110" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Power</text>
+<rect x="450" y="140" width="260" height="668" rx="12" fill="#15181b" stroke="#000" stroke-width="1.5"/>
+<path d="M500 180v-22h24v22h24v-22h24v22h24v-22h24v22h24v-22" fill="none" stroke="#c9a94a" stroke-width="4"/>
+<rect x="500" y="200" width="160" height="170" rx="6" fill="#c3c9ce" stroke="#777" stroke-width="1.5"/>
+<text x="580" y="290" font-size="26" fill="#1f2933" text-anchor="middle" font-weight="bold">ESP32</text>
+<rect x="545" y="776" width="70" height="44" rx="6" fill="#aab2b9" stroke="#666" stroke-width="1.5"/>
+<text x="580" y="764" font-size="15" fill="#fff" text-anchor="middle" font-weight="normal">USB-C</text>
+<rect x="384" y="154" width="62" height="28" rx="5" fill="#b3261e" stroke="none" stroke-width="1.5"/>
+<text x="415" y="174" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">EN</text>
+<rect x="326" y="156" width="50" height="24" rx="5" fill="#fff" stroke="#b3261e" stroke-width="1.5"/>
+<text x="351" y="173" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">NO</text>
+<text x="316" y="174" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">Reset button. Leave empty.</text>
+<circle cx="462" cy="168" r="6" fill="#d9b44a"/>
+<rect x="384" y="196" width="62" height="28" rx="5" fill="#1d5fbf" stroke="none" stroke-width="1.5"/>
+<text x="415" y="216" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">VP</text>
+<rect x="326" y="198" width="50" height="24" rx="5" fill="#fff" stroke="#1d5fbf" stroke-width="1.5"/>
+<text x="351" y="215" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">IN</text>
+<text x="316" y="216" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">Input only. Analog. (GPIO 36)</text>
+<circle cx="462" cy="210" r="6" fill="#d9b44a"/>
+<rect x="384" y="238" width="62" height="28" rx="5" fill="#1d5fbf" stroke="none" stroke-width="1.5"/>
+<text x="415" y="258" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">VN</text>
+<rect x="326" y="240" width="50" height="24" rx="5" fill="#fff" stroke="#1d5fbf" stroke-width="1.5"/>
+<text x="351" y="257" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">IN</text>
+<text x="316" y="258" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">Input only. Analog. (GPIO 39)</text>
+<circle cx="462" cy="252" r="6" fill="#d9b44a"/>
+<rect x="384" y="280" width="62" height="28" rx="5" fill="#1d5fbf" stroke="none" stroke-width="1.5"/>
+<text x="415" y="300" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D34</text>
+<rect x="326" y="282" width="50" height="24" rx="5" fill="#fff" stroke="#1d5fbf" stroke-width="1.5"/>
+<text x="351" y="299" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">IN</text>
+<text x="316" y="300" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">Input only. Analog.</text>
+<circle cx="462" cy="294" r="6" fill="#d9b44a"/>
+<rect x="384" y="322" width="62" height="28" rx="5" fill="#1d5fbf" stroke="none" stroke-width="1.5"/>
+<text x="415" y="342" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D35</text>
+<rect x="326" y="324" width="50" height="24" rx="5" fill="#fff" stroke="#1d5fbf" stroke-width="1.5"/>
+<text x="351" y="341" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">IN</text>
+<text x="316" y="342" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">Input only. Analog.</text>
+<circle cx="462" cy="336" r="6" fill="#d9b44a"/>
+<rect x="384" y="364" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="415" y="384" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D32</text>
+<rect x="326" y="366" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="351" y="383" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="316" y="384" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">In or out. Also analog.</text>
+<circle cx="462" cy="378" r="6" fill="#d9b44a"/>
+<rect x="384" y="406" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="415" y="426" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D33</text>
+<rect x="326" y="408" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="351" y="425" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="316" y="426" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">In or out. Also analog.</text>
+<circle cx="462" cy="420" r="6" fill="#d9b44a"/>
+<rect x="384" y="448" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="415" y="468" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D25</text>
+<rect x="326" y="450" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="351" y="467" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="316" y="468" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">In or out</text>
+<circle cx="462" cy="462" r="6" fill="#d9b44a"/>
+<rect x="384" y="490" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="415" y="510" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D26</text>
+<rect x="326" y="492" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="351" y="509" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="316" y="510" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">In or out</text>
+<circle cx="462" cy="504" r="6" fill="#d9b44a"/>
+<rect x="384" y="532" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="415" y="552" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D27</text>
+<rect x="326" y="534" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="351" y="551" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="316" y="552" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">In or out</text>
+<circle cx="462" cy="546" r="6" fill="#d9b44a"/>
+<rect x="384" y="574" width="62" height="28" rx="5" fill="#f2b705" stroke="none" stroke-width="1.5"/>
+<text x="415" y="594" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">D14</text>
+<rect x="326" y="576" width="50" height="24" rx="5" fill="#fff" stroke="#f2b705" stroke-width="1.5"/>
+<text x="351" y="593" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">CARE</text>
+<text x="316" y="594" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">Pulses at start-up</text>
+<circle cx="462" cy="588" r="6" fill="#d9b44a"/>
+<rect x="384" y="616" width="62" height="28" rx="5" fill="#f2b705" stroke="none" stroke-width="1.5"/>
+<text x="415" y="636" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">D12</text>
+<rect x="326" y="618" width="50" height="24" rx="5" fill="#fff" stroke="#f2b705" stroke-width="1.5"/>
+<text x="351" y="635" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">CARE</text>
+<text x="316" y="636" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">Must be LOW at start-up</text>
+<circle cx="462" cy="630" r="6" fill="#d9b44a"/>
+<rect x="384" y="658" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="415" y="678" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D13</text>
+<rect x="326" y="660" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="351" y="677" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="316" y="678" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">In or out</text>
+<circle cx="462" cy="672" r="6" fill="#d9b44a"/>
+<rect x="384" y="700" width="62" height="28" rx="5" fill="#4b5563" stroke="none" stroke-width="1.5"/>
+<text x="415" y="720" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="326" y="702" width="50" height="24" rx="5" fill="#fff" stroke="#4b5563" stroke-width="1.5"/>
+<text x="351" y="719" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">PWR</text>
+<text x="316" y="720" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">0 V return</text>
+<circle cx="462" cy="714" r="6" fill="#d9b44a"/>
+<rect x="384" y="742" width="62" height="28" rx="5" fill="#4b5563" stroke="none" stroke-width="1.5"/>
+<text x="415" y="762" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">VIN</text>
+<rect x="326" y="744" width="50" height="24" rx="5" fill="#fff" stroke="#4b5563" stroke-width="1.5"/>
+<text x="351" y="761" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">PWR</text>
+<text x="316" y="762" font-size="15" fill="#1f2933" text-anchor="end" font-weight="normal">5 V supply</text>
+<circle cx="462" cy="756" r="6" fill="#d9b44a"/>
+<rect x="714" y="154" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="745" y="174" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D23</text>
+<rect x="784" y="156" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="809" y="173" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="844" y="174" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">In or out. SPI data.</text>
+<circle cx="698" cy="168" r="6" fill="#d9b44a"/>
+<rect x="714" y="196" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="745" y="216" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D22</text>
+<rect x="784" y="198" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="809" y="215" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="844" y="216" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">In or out. I2C clock (SCL).</text>
+<circle cx="698" cy="210" r="6" fill="#d9b44a"/>
+<rect x="714" y="238" width="62" height="28" rx="5" fill="#b3261e" stroke="none" stroke-width="1.5"/>
+<text x="745" y="258" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">TX0</text>
+<rect x="784" y="240" width="50" height="24" rx="5" fill="#fff" stroke="#b3261e" stroke-width="1.5"/>
+<text x="809" y="257" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">NO</text>
+<text x="844" y="258" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Used by the USB link</text>
+<circle cx="698" cy="252" r="6" fill="#d9b44a"/>
+<rect x="714" y="280" width="62" height="28" rx="5" fill="#b3261e" stroke="none" stroke-width="1.5"/>
+<text x="745" y="300" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">RX0</text>
+<rect x="784" y="282" width="50" height="24" rx="5" fill="#fff" stroke="#b3261e" stroke-width="1.5"/>
+<text x="809" y="299" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">NO</text>
+<text x="844" y="300" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Used by the USB link</text>
+<circle cx="698" cy="294" r="6" fill="#d9b44a"/>
+<rect x="714" y="322" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="745" y="342" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D21</text>
+<rect x="784" y="324" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="809" y="341" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="844" y="342" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">In or out. I2C data (SDA).</text>
+<circle cx="698" cy="336" r="6" fill="#d9b44a"/>
+<rect x="714" y="364" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="745" y="384" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D19</text>
+<rect x="784" y="366" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="809" y="383" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="844" y="384" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">In or out. SPI data.</text>
+<circle cx="698" cy="378" r="6" fill="#d9b44a"/>
+<rect x="714" y="406" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="745" y="426" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D18</text>
+<rect x="784" y="408" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="809" y="425" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="844" y="426" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">In or out. SPI clock.</text>
+<circle cx="698" cy="420" r="6" fill="#d9b44a"/>
+<rect x="714" y="448" width="62" height="28" rx="5" fill="#f2b705" stroke="none" stroke-width="1.5"/>
+<text x="745" y="468" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">D5</text>
+<rect x="784" y="450" width="50" height="24" rx="5" fill="#fff" stroke="#f2b705" stroke-width="1.5"/>
+<text x="809" y="467" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">CARE</text>
+<text x="844" y="468" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Read at start-up</text>
+<circle cx="698" cy="462" r="6" fill="#d9b44a"/>
+<rect x="714" y="490" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="745" y="510" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D17</text>
+<rect x="784" y="492" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="809" y="509" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="844" y="510" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">In or out</text>
+<circle cx="698" cy="504" r="6" fill="#d9b44a"/>
+<rect x="714" y="532" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="745" y="552" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D16</text>
+<rect x="784" y="534" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="809" y="551" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="844" y="552" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">In or out</text>
+<circle cx="698" cy="546" r="6" fill="#d9b44a"/>
+<rect x="714" y="574" width="62" height="28" rx="5" fill="#1b7f4b" stroke="none" stroke-width="1.5"/>
+<text x="745" y="594" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">D4</text>
+<rect x="784" y="576" width="50" height="24" rx="5" fill="#fff" stroke="#1b7f4b" stroke-width="1.5"/>
+<text x="809" y="593" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">OK</text>
+<text x="844" y="594" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">In or out</text>
+<circle cx="698" cy="588" r="6" fill="#d9b44a"/>
+<rect x="714" y="616" width="62" height="28" rx="5" fill="#f2b705" stroke="none" stroke-width="1.5"/>
+<text x="745" y="636" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">D2</text>
+<rect x="784" y="618" width="50" height="24" rx="5" fill="#fff" stroke="#f2b705" stroke-width="1.5"/>
+<text x="809" y="635" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">CARE</text>
+<text x="844" y="636" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Read at start-up. Often a blue LED.</text>
+<circle cx="698" cy="630" r="6" fill="#d9b44a"/>
+<rect x="714" y="658" width="62" height="28" rx="5" fill="#f2b705" stroke="none" stroke-width="1.5"/>
+<text x="745" y="678" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">D15</text>
+<rect x="784" y="660" width="50" height="24" rx="5" fill="#fff" stroke="#f2b705" stroke-width="1.5"/>
+<text x="809" y="677" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">CARE</text>
+<text x="844" y="678" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">Read at start-up</text>
+<circle cx="698" cy="672" r="6" fill="#d9b44a"/>
+<rect x="714" y="700" width="62" height="28" rx="5" fill="#4b5563" stroke="none" stroke-width="1.5"/>
+<text x="745" y="720" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="784" y="702" width="50" height="24" rx="5" fill="#fff" stroke="#4b5563" stroke-width="1.5"/>
+<text x="809" y="719" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">PWR</text>
+<text x="844" y="720" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">0 V return</text>
+<circle cx="698" cy="714" r="6" fill="#d9b44a"/>
+<rect x="714" y="742" width="62" height="28" rx="5" fill="#4b5563" stroke="none" stroke-width="1.5"/>
+<text x="745" y="762" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">3V3</text>
+<rect x="784" y="744" width="50" height="24" rx="5" fill="#fff" stroke="#4b5563" stroke-width="1.5"/>
+<text x="809" y="761" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">PWR</text>
+<text x="844" y="762" font-size="15" fill="#1f2933" text-anchor="start" font-weight="normal">3.3 V supply</text>
+<circle cx="698" cy="756" r="6" fill="#d9b44a"/>
+<text x="30" y="838" font-size="16" fill="#1f2933" text-anchor="start" font-weight="bold">Signal pins take 3.3 V at most. Never connect 5 V to one.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0ZDM5ZjE4OC1hNjgwLTQ0ZjctYTE4YS02ODVjOTZmNjQ3MTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHS/9RUQubLvjvhRZg45bp0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNzdiZTE5Zi1lZmUwLTQyMWMtODg3My1kNjQ4ZTQzYWU4ZmJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNotl1p9SdsPKVWnhezCOh8tAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggoFXYf0MsO01TTtS7EqalvRcCu0GUH4aArR2IJmPmYtmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPyXPNhBxC6qC8ub+hMZc2MAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJEr+/su6BIVbH8cY4XJV6yjEINlC7iQueV56cc+JNNwZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GU6oZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRkMzlmMTg4LWE2ODAtNDRmNy1hMThhLTY4NWM5NmY2NDcxNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVhNzYzOTUyLTU2MGUtNGIzNi1hNmZlLWQwOTFlNDk1MDQ3NHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCgVdh/Qyw7TVNO1LsSpqW9FwK7QZQfhoCtHYgmY+Zi2aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggp7M1aw1XsdvC2oj7rNaQofoenPvmzUdzXkuBL+zoODmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggdMuVFYAh3xCQAd+mWtg3no0M38gjEOmMsQSt/Y0fGEt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEamjqjxWVGU/92X1dwyPodPslUhsRwUY0OGbXgzKbtwfSPdhTjI93VLiLmf1m92/iWr3xezblj5RNefc5tPIVk=</c2pa:manifest></metadata></svg>

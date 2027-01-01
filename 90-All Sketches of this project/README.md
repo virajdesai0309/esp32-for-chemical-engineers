@@ -5,6 +5,7 @@ Every program (sketch) used in this repo, in one place. Each lesson links to its
 | Sketch | What it does | Used in |
 |---|---|---|
 | [SetupTest](SetupTest/SetupTest.ino) | Sends messages to the Serial Monitor to prove that the setup works. No wiring needed. | [Setup](../02-esp32-fundamentals/00-setup/README.md) |
+| [BlinkLED](BlinkLED/BlinkLED.ino) | Switches an LED on `D26` on and off, one second each | [Lesson 1: first program](../02-esp32-fundamentals/01-first-program/README.md) |
 
 ## To open one
 

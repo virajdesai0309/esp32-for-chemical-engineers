@@ -296,4 +296,4 @@ The Arduino IDE setup above is all you need. If you prefer VS Code, the **pioard
 
 ---
 
-Previous: [01 Basics](../../01-basics/README.md) · [Module index](../README.md)
+Previous: [01 Basics](../../01-basics/README.md) · [Module index](../README.md) · Next: [Pin guide](../../reference/esp32-pins.md), then [Lesson 1: blink an LED](../01-first-program/README.md)
