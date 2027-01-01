@@ -6,7 +6,7 @@
 |---|---|---|---|
 | [`00-setup`](00-setup/README.md) | **Do this first.** Install the software and send a test program | ESP32, USB data cable | Setting up the engineering workstation |
 | [`01-first-program`](01-first-program/README.md) | Blink an LED | LED, 220 Ω | First PLC download |
-| `02-reading-a-button` | Digital input, built-in pull-up, debounce | Push button | PLC digital input (DI) |
+| [`02-reading-a-button`](02-reading-a-button/README.md) | Digital input, built-in pull-up, debounce | Push button, LED, 220 Ω | PLC digital input (DI) |
 | `03-analog-input-ldr` | Turn a voltage into a number, then into engineering units | LDR, 10 kΩ | Analog input (AI) scaling |
 | `04-pwm-rgb-led` | Vary an output from 0 to 100% | KY-016 RGB LED | Time-proportioned output |
 | `05-oled-display` | Show a live value | 0.96 inch OLED | Local indicator |

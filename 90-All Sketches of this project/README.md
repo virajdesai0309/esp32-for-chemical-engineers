@@ -6,6 +6,8 @@ Every program (sketch) used in this repo, in one place. Each lesson links to its
 |---|---|---|
 | [SetupTest](SetupTest/SetupTest.ino) | Sends messages to the Serial Monitor to prove that the setup works. No wiring needed. | [Setup](../02-esp32-fundamentals/00-setup/README.md) |
 | [BlinkLED](BlinkLED/BlinkLED.ino) | Switches an LED on `D26` on and off, one second each | [Lesson 1: first program](../02-esp32-fundamentals/01-first-program/README.md) |
+| [ButtonLED](ButtonLED/ButtonLED.ino) | Lights the LED while you hold the button on `D27` | [Lesson 2: read a push button](../02-esp32-fundamentals/02-reading-a-button/README.md) |
+| [ButtonToggle](ButtonToggle/ButtonToggle.ino) | Press once for on, press again for off | [Lesson 2: read a push button](../02-esp32-fundamentals/02-reading-a-button/README.md) |
 
 ## To open one
 

@@ -162,4 +162,4 @@ A PLC keeps scanning while its timers run. `delay()` doesn't work that way: **th
 
 ---
 
-Previous: [Setup](../00-setup/README.md) · [Module index](../README.md)
+Previous: [Setup](../00-setup/README.md) · [Module index](../README.md) · Next: [Lesson 2: read a push button](../02-reading-a-button/README.md)
