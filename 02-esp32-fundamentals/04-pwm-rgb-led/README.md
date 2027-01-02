@@ -337,4 +337,4 @@ A real analog output sends a steady 4 to 20 mA. PWM is still only on or off, and
 
 ---
 
-Previous: [Lesson 2: read a push button](../02-reading-a-button/README.md) · [Module index](../README.md)
+Previous: [Lesson 2: read a push button](../02-reading-a-button/README.md) · [Module index](../README.md) · Next: [Lesson 5: OLED display](../05-oled-display/README.md)

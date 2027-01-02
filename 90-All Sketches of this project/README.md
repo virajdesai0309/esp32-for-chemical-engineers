@@ -10,6 +10,9 @@ Every program (sketch) used in this repo, in one place. Each lesson links to its
 | [ButtonToggle](ButtonToggle/ButtonToggle.ino) | Press once for on, press again for off | [Lesson 2: read a push button](../02-esp32-fundamentals/02-reading-a-button/README.md) |
 | [RGBFade](RGBFade/RGBFade.ino) | Ramps red, green and blue from 0 to 100% and back | [Lesson 4: RGB LED](../02-esp32-fundamentals/04-pwm-rgb-led/README.md) |
 | [StatusLamp](StatusLamp/StatusLamp.ino) | Steps through stopped, running, warning and trip colours with the button | [Lesson 4: RGB LED](../02-esp32-fundamentals/04-pwm-rgb-led/README.md) |
+| [I2CScan](I2CScan/I2CScan.ino) | Finds the address of any I2C device that is connected | [Lesson 5: OLED display](../02-esp32-fundamentals/05-oled-display/README.md) |
+| [HelloOLED](HelloOLED/HelloOLED.ino) | Writes text on the OLED display. Needs the Adafruit SSD1306 library. | [Lesson 5: OLED display](../02-esp32-fundamentals/05-oled-display/README.md) |
+| [BagCounter](BagCounter/BagCounter.ino) | Counts 25 kg bags with the button, and shows the total and a bar graph. Needs the Adafruit SSD1306 library. | [Lesson 5: OLED display](../02-esp32-fundamentals/05-oled-display/README.md) |
 
 ## To open one
 
@@ -28,6 +31,8 @@ SetupTest/
 2. Type the name only, such as `BlinkLED`. Don't type `.ino`, because the IDE adds it.
 3. Use no spaces in the name.
 4. Add a row to the table above.
+
+**Libraries are not stored in this repo.** If a sketch needs one, its row says so, and its lesson shows how to install it. If your Arduino IDE creates a `libraries` folder here, leave it. Git ignores it.
 
 **Before sharing a sketch,** take out Wi-Fi names, passwords and keys.
 

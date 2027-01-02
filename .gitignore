@@ -9,6 +9,9 @@ build/
 *.elf
 *.map
 
+# Libraries installed by the Arduino IDE
+libraries/
+
 # Editors and operating systems
 .vscode/
 .idea/

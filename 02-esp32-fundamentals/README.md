@@ -9,7 +9,7 @@
 | [`02-reading-a-button`](02-reading-a-button/README.md) | Digital input, built-in pull-up, debounce | Push button, LED, 220 Ω | PLC digital input (DI) |
 | `03-analog-input-ldr` (on hold) | Turn a voltage into a number, then into engineering units | LDR, 10 kΩ | Analog input (AI) scaling |
 | [`04-pwm-rgb-led`](04-pwm-rgb-led/README.md) | Vary an output from 0 to 100% | RGB LED module, push button | Time-proportioned output |
-| `05-oled-display` | Show a live value | 0.96 inch OLED | Local indicator |
+| [`05-oled-display`](05-oled-display/README.md) | Show a live value | 0.96 inch OLED, push button | Local indicator |
 | `06-wifi-and-mqtt` | Send a reading to another device | ESP32 only | Link to SCADA |
 
 ## Choosing pins

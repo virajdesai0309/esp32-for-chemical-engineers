@@ -12,6 +12,7 @@ Projects label devices in the style of ISA-5.1, the standard behind P&ID tags. T
 | F | Flow | | V | Valve |
 | A | Analysis, such as gas | | S | Switch |
 | H | Hand (operator) | | AH / AL | Alarm high / alarm low |
+| W | Weight | | Q (second letter) | Total so far |
 
 | Tag | Reads as | Device in this repo |
 |---|---|---|
@@ -24,5 +25,6 @@ Projects label devices in the style of ISA-5.1, the standard behind P&ID tags. T
 | AT-301 | Analysis transmitter | MQ-2 |
 | AAH-301 | Analysis alarm, high | LED and buzzer |
 | HS-401 | Hand switch | Push button |
+| WQI-101 | Weight total indicator | OLED display in the bag counter |
 
 Using tags in code makes it readable to a process engineer: `TAH101_SETPOINT` says more than `limit1`.
