@@ -14,4 +14,4 @@ These are teaching models. Read [SAFETY.md](../SAFETY.md) before copying any ide
 
 ---
 
-Previous: [03 Sensors and actuators](../03-sensors-and-actuators/README.md) · [Repo home](../README.md)
+Previous: [03 Sensors and actuators](../03-sensors-and-actuators/README.md) · Next: [05 Fun projects](../05-fun-projects/README.md) · [Repo home](../README.md)

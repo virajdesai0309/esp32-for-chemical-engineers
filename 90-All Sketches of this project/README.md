@@ -13,6 +13,7 @@ Every program (sketch) used in this repo, in one place. Each lesson links to its
 | [I2CScan](I2CScan/I2CScan.ino) | Finds the address of any I2C device that is connected | [Lesson 5: OLED display](../02-esp32-fundamentals/05-oled-display/README.md) |
 | [HelloOLED](HelloOLED/HelloOLED.ino) | Writes text on the OLED display. Needs the Adafruit SSD1306 library. | [Lesson 5: OLED display](../02-esp32-fundamentals/05-oled-display/README.md) |
 | [BagCounter](BagCounter/BagCounter.ino) | Counts 25 kg bags with the button, and shows the total and a bar graph. Needs the Adafruit SSD1306 library. | [Lesson 5: OLED display](../02-esp32-fundamentals/05-oled-display/README.md) |
+| [GrumpyClock](GrumpyClock/GrumpyClock.ino) | Blinking eyes that get annoyed and show the time when you press the button. Needs the Adafruit SSD1306 library. | [Fun project 1: the Grumpy Clock](../05-fun-projects/01-grumpy-clock/README.md) |
 
 ## To open one
 

@@ -36,6 +36,7 @@ The [full analogy table](reference/analogies.md) also says where each comparison
 | [02 ESP32 fundamentals](02-esp32-fundamentals/README.md) | Software setup, first program, inputs, outputs, display, Wi-Fi | Setup ready, lessons planned |
 | [03 Sensors and actuators](03-sensors-and-actuators/README.md) | Temperature, level, gas, moisture, relay, servo and more | Planned |
 | [04 Process projects](04-process-projects/README.md) | Temperature alarm, tank level control, gas alarm, batch permissive, mini DCS | Planned |
+| [05 Fun projects](05-fun-projects/README.md) | Builds with no plant purpose at all, starting with a clock that hates being asked the time | First one ready |
 | [All sketches](90-All%20Sketches%20of%20this%20project/README.md) | Every program used in the lessons, in one folder | Growing |
 | [Reference](reference/README.md) | Analogies, glossary, resistor colours, ISA tags | Ready |
 
